@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shrutiraj-portfolio.github.io/dance/sitemap.xml
